@@ -76,6 +76,8 @@ document.addEventListener('alpine:init', () => {
         const resp = await fetch('data/catalogo.json');
         const data = await resp.json();
         this.productos = data.productos || [];
+        this.legado = data.legado || {};
+        this._migrarLegado();
       } catch (e) {
         console.error('No se pudo cargar el catálogo:', e);
       }
@@ -88,6 +90,42 @@ document.addEventListener('alpine:init', () => {
       } catch (e) {
         console.error('No se pudieron cargar las promos:', e);
       }
+    },
+
+    // --- Migración de ids viejos (spec Operaciones 2026-11-03) ---
+    // Antes "Color Defense Shampoo 330 ml / 1500 ml" era UN producto. Ahora cada
+    // presentación es un producto aparte. Los items guardados con el id viejo no
+    // dicen qué tamaño era, así que no los adivinamos: los sacamos y avisamos.
+    legado: {},
+    _limpiarItems(items) {
+      const fuera = [];
+      const quedan = (items || []).filter(i => {
+        if (this.legado[i.id]) { fuera.push(i.id); return false; }
+        return true;
+      });
+      return { quedan, fuera };
+    },
+    _migrarLegado() {
+      if (!Object.keys(this.legado).length) return;
+      let hubo = false;
+      const c = this._limpiarItems(this.carrito);
+      if (c.fuera.length) { this.carrito = c.quedan; this._persistirCarrito(); hubo = true; }
+      const ultimos = this._leerLS(LS.ultimos, []);
+      let tocado = false;
+      ultimos.forEach(p => {
+        const r = this._limpiarItems(p.items);
+        if (r.fuera.length) { p.items = r.quedan; tocado = true; }
+      });
+      if (tocado) { this._guardarLS(LS.ultimos, ultimos); this.ultimoPedido = ultimos[0] || null; hubo = true; }
+      if (this.pedidoFrecuente) {
+        const r = this._limpiarItems(this.pedidoFrecuente.items);
+        if (r.fuera.length) {
+          this.pedidoFrecuente.items = r.quedan;
+          this._guardarLS(LS.frecuente, this.pedidoFrecuente);
+          hubo = true;
+        }
+      }
+      if (hubo) this.mostrarToast('Algunos productos ahora vienen por tamaño: volvé a elegirlos en el catálogo');
     },
 
     // --- Persistencia (localStorage, PRD §5) ---
@@ -119,7 +157,7 @@ document.addEventListener('alpine:init', () => {
         const partes = items.slice(0, 3).map(i => {
           const prod = this.productoPorId(i.id);
           const nombre = prod ? prod.nombre : i.id;
-          const tono = i.variant ? ` (${i.variant.code})` : '';
+          const tono = i.variant ? ` (${this._tonoCatalogo(i.variant.code)})` : '';
           return `${i.qty}× ${nombre}${tono}`;
         });
         const resto = items.length - 3;
@@ -245,9 +283,27 @@ document.addEventListener('alpine:init', () => {
       return this.carrito.length > 0 || this.hayAdicionales;
     },
 
+    // --- Formato del renglón (spec Operaciones 2026-11-03) ---
+    // Reglas: "N x" siempre (aunque sea 1), código de Operaciones entre corchetes
+    // adelante ("[—]" si todavía no lo tenemos), nombre + presentación del
+    // catálogo de Operaciones, una sola presentación por renglón.
+    _codigoRenglon(prod) {
+      return prod && prod.codigoOps ? `[${prod.codigoOps}]` : '[—]';
+    },
+    _nombreRenglon(prod) {
+      if (!prod) return '(producto)';
+      if (prod.nombreOps) return prod.presentacion ? `${prod.nombreOps} ${prod.presentacion}` : prod.nombreOps;
+      // Sin nombre de Operaciones: el de la app sin el texto de folleto tras " — ".
+      return prod.nombre.replace(/\s+—\s+[^—]*?(?=\s\d|$)/, '').replace(/\s+—\s+/g, ' ');
+    },
+    // Tono con el separador del catálogo: "6/00" -> "6.00".
+    _tonoCatalogo(code) {
+      return String(code).replace(/\//g, '.');
+    },
+
     // Agrupa el carrito por producto para armar las líneas del mensaje.
-    // Los productos con tono se juntan en una sola línea con la lista de tonos
-    // ("(tonos: 7.1, 7.3 x2)"); los simples van con su cantidad ("2 x ...").
+    // Los productos con tono van en un solo renglón con todos los tonos y su
+    // cantidad ("(tonos: 7.1 x1, 7.3 x2)"); los simples, "2 x [código] Nombre".
     _lineasProductos() {
       const grupos = [];
       const indice = {};
@@ -258,19 +314,20 @@ document.addEventListener('alpine:init', () => {
           indice[item.id] = g;
           grupos.push(g);
         }
-        if (item.variant) g.tonos.push({ code: item.variant.code, qty: item.qty });
+        if (item.variant) g.tonos.push({ code: this._tonoCatalogo(item.variant.code), qty: item.qty });
         else g.simple += item.qty;
       });
 
       const lineas = [];
       grupos.forEach(g => {
-        const nombre = g.prod ? g.prod.nombre : '(producto)';
+        const cod = this._codigoRenglon(g.prod);
+        const nombre = this._nombreRenglon(g.prod);
         if (g.tonos.length) {
-          // Cada tono: solo el código; si la cantidad es >1 se sufija "xN".
-          const tonos = g.tonos.map(t => (t.qty > 1 ? `${t.code} x${t.qty}` : t.code)).join(', ');
-          lineas.push(`- ${nombre} (tonos: ${tonos})`);
+          const total = g.tonos.reduce((a, t) => a + t.qty, 0);
+          const tonos = g.tonos.map(t => `${t.code} x${t.qty}`).join(', ');
+          lineas.push(`- ${total} x ${cod} ${nombre} (tonos: ${tonos})`);
         }
-        if (g.simple > 0) lineas.push(`- ${g.simple} x ${nombre}`);
+        if (g.simple > 0) lineas.push(`- ${g.simple} x ${cod} ${nombre}`);
       });
       return lineas;
     },
@@ -287,7 +344,7 @@ document.addEventListener('alpine:init', () => {
       partes.push('🛒 Pedido TopStyle');
       partes.push('');
       const nombre = this.nombre.trim();
-      partes.push(nombre ? `Hola! Soy ${nombre}` : 'Hola!');
+      if (nombre) partes.push(`Cliente: ${nombre}`);
 
       const prods = this._lineasProductos();
       if (prods.length) {

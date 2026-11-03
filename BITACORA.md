@@ -5,6 +5,25 @@ Rutina de cierre de sesión: grabar memorias, anotar acá el resumen, commit + p
 
 ---
 
+## Sesión 6 — 2026-11-03 (mensaje de pedido legible por Operaciones)
+
+Pedido de Operaciones (spec `spec_mensaje_pedido_app_cliente.md`): el intérprete
+del grupo "Pedidos" no podía leer bien los mensajes de la app.
+- **Una presentación por producto.** Los 20 productos "330 ml / 1500 ml" se
+  partieron en 2 (ids con sufijo `-330`, `-1500`, etc.). Catálogo: 85 -> 105.
+  Color Defense Acondicionador chico corregido a **230 ml** (no existe 250).
+- **Renglón nuevo:** `- N x [codigoOps] nombreOps presentacion`. "N x" siempre,
+  también en tonos y cada tono con `xN`. `[—]` si falta el código. Tonos con
+  punto (`6/00` -> `6.00`). "Hola! Soy X" -> "Cliente: X".
+- **Campos nuevos en catalogo.json:** `codigoOps`, `nombreOps`, `presentacion`.
+  Cargados solo los confirmados por Operaciones (838, 841, 840, 843 + 4 nombres).
+  Resto: `scripts/codigos-ops.py exportar` -> completar CSV -> `importar`.
+- **Migración:** carrito/historial/frecuente con ids viejos pierden esos items
+  (no se adivina el tamaño) y se avisa con un toast.
+- SW `v18` -> `v19`, `.version` actualizado.
+
+---
+
 ## Sesión 5 — 2026-06-04 (deploy + WhatsApp prod + rediseño → V1 A TESTING)
 
 **Deploy DESTRABADO y confirmado.** El build del commit con `public/` anduvo
