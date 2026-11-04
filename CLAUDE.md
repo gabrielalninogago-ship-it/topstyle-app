@@ -8,10 +8,12 @@ App pública de **TopStyle** (negocio de Gabb, hair cosmetics / distribución de
 productos profesionales). PWA **estática** (HTML + CSS + Alpine.js + localStorage,
 **sin backend**): el cliente arma un pedido y lo manda **por WhatsApp**.
 
-## Estado (al 2026-06-04)
+## Estado (al 2026-11-03)
 **V1 deployada y EN TESTING.** MVP completo (pasos 1-13 del PRD) + deploy
 confirmado + WhatsApp productivo + logo optimizado + rediseño de conversión.
-Los cambios/agregados que surjan del testing los trae Gabb.
+Sesión 6: mensaje de WhatsApp legible por Operaciones (`N x [codigoOps] nombre`,
+catálogo 105 productos, SW v19). Faltan la mayoría de los `codigoOps`
+(`scripts/codigos-ops.py`). Los cambios que surjan del testing los trae Gabb.
 
 ## Dónde está todo
 - **Código (este repo):** `/home/gabb/topstyle-app/` · sitio en `public/`.

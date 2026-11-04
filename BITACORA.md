@@ -21,6 +21,10 @@ del grupo "Pedidos" no podía leer bien los mensajes de la app.
 - **Migración:** carrito/historial/frecuente con ids viejos pierden esos items
   (no se adivina el tamaño) y se avisa con un toast.
 - SW `v18` -> `v19`, `.version` actualizado.
+- **Deploy:** patch aplicado con `git am` sin conflictos (commit `f469714`),
+  push a `main`, producción verificada con curl: sirve `topstyle-v19`, catálogo
+  count 105 y el `.version` nuevo. Falta que Gabb pruebe el mensaje en el celu.
+- Apareció una rama remota `cloudflare/workers-autoconfig` (de Cloudflare, sin tocar).
 
 ---
 
