@@ -42,6 +42,16 @@ def importar():
                 if v and p.get(campo) != v:
                     p[campo] = v
                     cambios += 1
+    # Control: dos productos distintos no pueden salir con el mismo renglón en el
+    # WhatsApp (pasó con White Power Plex = "Polvo decolorante", 2026-12-01).
+    vistos = {}
+    for p in d['productos']:
+        if p.get('nombreOps') and not p.get('codigoOps'):
+            clave = (p['nombreOps'].lower(), (p.get('presentacion') or '').lower())
+            if clave in vistos:
+                sys.exit(f'ERROR: {p["id"]} y {vistos[clave]} saldrían iguales en el pedido. '
+                         'Cargá el codigoOps o dejá nombreOps vacío. No se guardó nada.')
+            vistos[clave] = p['id']
     CAT.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     faltan = sum(1 for p in d['productos'] if not p.get('codigoOps'))
     print(f'OK: {cambios} cambios. Productos sin codigoOps: {faltan}.')

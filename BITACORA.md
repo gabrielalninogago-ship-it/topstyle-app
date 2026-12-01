@@ -5,6 +5,18 @@ Rutina de cierre de sesión: grabar memorias, anotar acá el resumen, commit + p
 
 ---
 
+## Sesión 8 — 2026-12-01 (White Power Plex salía como "Polvo decolorante")
+
+Bug introducido en la sesión 6: a `white-power-plex-500` se le cargó
+`nombreOps: "Polvo decolorante"` (dato de la spec de Operaciones), y en el
+WhatsApp salía igual que el polvo decolorante común (azul). Imposible
+distinguirlos. Fix: `nombreOps` de White vuelve a `null`, ahora sale
+"White Power Plex 500 g". `scripts/codigos-ops.py importar` frena si dos productos
+sin código quedarían con el mismo renglón. SW `v20` -> `v21`.
+Pendiente: que Operaciones pase el código real de White, Mint y el azul.
+
+---
+
 ## Sesión 7 — 2026-12-01 (número de WhatsApp nuevo)
 
 `WHATSAPP_NUMBER` `5491127395984` -> `5491126520997` (número nuevo de TopStyle,
