@@ -49,4 +49,4 @@ Leé `BITACORA.md` (última sesión) y la memoria del proyecto.
   (custom domain del Worker; la app usa rutas relativas, sin cambios de código).
 - Fotos reales de los 27 productos Beauty Color + `is-equilibre-mascara`
   (van con placeholder).
-- WHATSAPP_NUMBER productivo `5491127395984` en `public/js/config.js`.
+- WHATSAPP_NUMBER productivo `5491126520997` en `public/js/config.js` (desde 2026-12-01; antes `5491127395984`).

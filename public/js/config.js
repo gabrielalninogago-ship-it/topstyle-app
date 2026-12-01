@@ -4,5 +4,5 @@
    ========================================================= */
 
 // Número de WhatsApp al que se manda el pedido (formato wa.me: sin + ni espacios).
-// PRODUCTIVO (Gabb dio el OK el 2026-06-04).
-window.WHATSAPP_NUMBER = '5491127395984';
+// PRODUCTIVO. Cambiado al número nuevo de TopStyle el 2026-12-01 (antes 5491127395984).
+window.WHATSAPP_NUMBER = '5491126520997';

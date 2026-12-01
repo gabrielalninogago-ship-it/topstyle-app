@@ -5,6 +5,14 @@ Rutina de cierre de sesión: grabar memorias, anotar acá el resumen, commit + p
 
 ---
 
+## Sesión 7 — 2026-12-01 (número de WhatsApp nuevo)
+
+`WHATSAPP_NUMBER` `5491127395984` -> `5491126520997` (número nuevo de TopStyle,
+11 2652-0997) en `public/js/config.js`. SW `v19` -> `v20`, `.version` actualizado.
+Los pedidos de la app ahora llegan al número nuevo.
+
+---
+
 ## Sesión 6 — 2026-11-03 (mensaje de pedido legible por Operaciones)
 
 Pedido de Operaciones (spec `spec_mensaje_pedido_app_cliente.md`): el intérprete
