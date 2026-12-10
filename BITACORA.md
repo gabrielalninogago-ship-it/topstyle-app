@@ -20,6 +20,11 @@ Beauty Color (27) sigue igual.
   silver-acondicionador-960ml (909), hair-mist-garden-100 y hair-mist-mare-100.
 - Acondicionadores Nutriv Cell, Volumizer y Équilibre: 250 ml pasa a 230 ml.
 - Foto nueva de Volume Fix (frasco blanco). SW `v21` -> `v22`.
+- Ajuste (mismo día): Nutriv Cell Acondicionador pasa a 240 ml (lista Question).
+  Coloration y Lumiplex quedan sin `codigoOps` a nivel producto: cada tono de
+  `paletas.json` trae `codigoOps` (código de barras, = código interno en
+  Operaciones) y `codigoQuestion` (formulario v45). El mensaje de WhatsApp todavía
+  manda el tono por nombre (lo lee así el intérprete de Operaciones). SW `v23`.
 
 ---
 

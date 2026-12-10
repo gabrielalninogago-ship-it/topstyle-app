@@ -634,7 +634,7 @@
     },
     {
       "id": "is-nutriv-cell-acond",
-      "nombre": "Nutriv Cell Acondicionador 230 ml",
+      "nombre": "Nutriv Cell Acondicionador 240 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
       "sublinea": null,
@@ -642,7 +642,7 @@
       "imagen": "assets/productos/is-nutriv-cell-acond.jpg",
       "requiereVariante": false,
       "lineaVariante": null,
-      "presentacion": "230 ml",
+      "presentacion": "240 ml",
       "codigoOps": "879",
       "nombreOps": null
     },

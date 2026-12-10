@@ -8,655 +8,873 @@
         "code": "1",
         "name": "Negro",
         "family": "Naturales",
-        "hex": "#252420"
+        "hex": "#252420",
+        "codigoOps": "7798120410788",
+        "codigoQuestion": "0001"
       },
       {
         "code": "3",
         "name": "Castaño oscuro",
         "family": "Naturales",
-        "hex": "#36281e"
+        "hex": "#36281e",
+        "codigoOps": "7798120410795",
+        "codigoQuestion": "0002"
       },
       {
         "code": "4",
         "name": "Castaño",
         "family": "Naturales",
-        "hex": "#442b20"
+        "hex": "#442b20",
+        "codigoOps": "7798120410801",
+        "codigoQuestion": "0003"
       },
       {
         "code": "5",
         "name": "Castaño claro",
         "family": "Naturales",
-        "hex": "#4c3127"
+        "hex": "#4c3127",
+        "codigoOps": "7798120410818",
+        "codigoQuestion": "0004"
       },
       {
         "code": "6",
         "name": "Rubio oscuro",
         "family": "Naturales",
-        "hex": "#825a39"
+        "hex": "#825a39",
+        "codigoOps": "7798120410825",
+        "codigoQuestion": "0005"
       },
       {
         "code": "7",
         "name": "Rubio",
         "family": "Naturales",
-        "hex": "#8e623c"
+        "hex": "#8e623c",
+        "codigoOps": "7798120410832",
+        "codigoQuestion": "0006"
       },
       {
         "code": "8",
         "name": "Rubio claro",
         "family": "Naturales",
-        "hex": "#9b6f46"
+        "hex": "#9b6f46",
+        "codigoOps": "7798120410849",
+        "codigoQuestion": "0007"
       },
       {
         "code": "9",
         "name": "Rubio muy claro",
         "family": "Naturales",
-        "hex": "#b1946b"
+        "hex": "#b1946b",
+        "codigoOps": "7798120410856",
+        "codigoQuestion": "0008"
       },
       {
         "code": "6NC",
         "name": "Rubio oscuro cálido",
         "family": "Naturales Cálidos",
-        "hex": "#68372b"
+        "hex": "#68372b",
+        "codigoOps": "7798120411419",
+        "codigoQuestion": "0064"
       },
       {
         "code": "7NC",
         "name": "Rubio cálido",
         "family": "Naturales Cálidos",
-        "hex": "#773d2b"
+        "hex": "#773d2b",
+        "codigoOps": "7798120411426",
+        "codigoQuestion": "0065"
       },
       {
         "code": "8NC",
         "name": "Rubio claro cálido",
         "family": "Naturales Cálidos",
-        "hex": "#905235"
+        "hex": "#905235",
+        "codigoOps": "7798120411433",
+        "codigoQuestion": "0066"
       },
       {
         "code": "9NC",
         "name": "Rubio muy claro cálido",
         "family": "Naturales Cálidos",
-        "hex": "#ad6d45"
+        "hex": "#ad6d45",
+        "codigoOps": "7798120411440",
+        "codigoQuestion": "0067"
       },
       {
         "code": "5/00",
         "name": "Castaño claro profundo",
         "family": "Naturales Profundos",
-        "hex": "#422828"
+        "hex": "#422828",
+        "codigoOps": "7798120411563",
+        "codigoQuestion": "0079"
       },
       {
         "code": "6/00",
         "name": "Rubio oscuro profundo",
         "family": "Naturales Profundos",
-        "hex": "#502f2b"
+        "hex": "#502f2b",
+        "codigoOps": "7798120411556",
+        "codigoQuestion": "0078"
       },
       {
         "code": "7/00",
         "name": "Rubio profundo",
         "family": "Naturales Profundos",
-        "hex": "#653b32"
+        "hex": "#653b32",
+        "codigoOps": "7798120411549",
+        "codigoQuestion": "0077"
       },
       {
         "code": "8/00",
         "name": "Rubio claro profundo",
         "family": "Naturales Profundos",
-        "hex": "#734536"
+        "hex": "#734536",
+        "codigoOps": "7798120411532",
+        "codigoQuestion": "0076"
       },
       {
         "code": "9/00",
         "name": "Rubio muy claro profundo",
         "family": "Naturales Profundos",
-        "hex": "#825542"
+        "hex": "#825542",
+        "codigoOps": "7798120411525",
+        "codigoQuestion": "0075"
       },
       {
         "code": "5.07",
         "name": "Castaño claro natural frío",
         "family": "Naturales Metalizados",
-        "hex": "#413024"
+        "hex": "#413024",
+        "codigoOps": "7798120411600",
+        "codigoQuestion": "0083"
       },
       {
         "code": "6.07",
         "name": "Rubio oscuro natural frío",
         "family": "Naturales Metalizados",
-        "hex": "#4c3c29"
+        "hex": "#4c3c29",
+        "codigoOps": "7798120411594",
+        "codigoQuestion": "0082"
       },
       {
         "code": "7.07",
         "name": "Rubio natural frío",
         "family": "Naturales Metalizados",
-        "hex": "#674f32"
+        "hex": "#674f32",
+        "codigoOps": "7798120411587",
+        "codigoQuestion": "0081"
       },
       {
         "code": "8.07",
         "name": "Rubio claro natural frío",
         "family": "Naturales Metalizados",
-        "hex": "#7e6241"
+        "hex": "#7e6241",
+        "codigoOps": "7798120411570",
+        "codigoQuestion": "0080"
       },
       {
         "code": "5.1",
         "name": "Castaño claro ceniza",
         "family": "Cenizas",
-        "hex": "#39221a"
+        "hex": "#39221a",
+        "codigoOps": "7798120411143",
+        "codigoQuestion": "0037"
       },
       {
         "code": "6.1",
         "name": "Rubio oscuro ceniza",
         "family": "Cenizas",
-        "hex": "#462e28"
+        "hex": "#462e28",
+        "codigoOps": "7798120411136",
+        "codigoQuestion": "0036"
       },
       {
         "code": "7.1",
         "name": "Rubio ceniza",
         "family": "Cenizas",
-        "hex": "#5f4034"
+        "hex": "#5f4034",
+        "codigoOps": "7798120411129",
+        "codigoQuestion": "0035"
       },
       {
         "code": "8.1",
         "name": "Rubio claro ceniza",
         "family": "Cenizas",
-        "hex": "#6a4a3c"
+        "hex": "#6a4a3c",
+        "codigoOps": "7798120411112",
+        "codigoQuestion": "0034"
       },
       {
         "code": "9.1",
         "name": "Rubio muy claro ceniza",
         "family": "Cenizas",
-        "hex": "#8e6c5a"
+        "hex": "#8e6c5a",
+        "codigoOps": "7798120411105",
+        "codigoQuestion": "0033"
       },
       {
         "code": "6.11",
         "name": "Rubio oscuro irisado",
         "family": "Cenizas Irisados",
-        "hex": "#3e2628"
+        "hex": "#3e2628",
+        "codigoOps": "7798120411068",
+        "codigoQuestion": "0029"
       },
       {
         "code": "7.11",
         "name": "Rubio irisado",
         "family": "Cenizas Irisados",
-        "hex": "#604642"
+        "hex": "#604642",
+        "codigoOps": "7798120411051",
+        "codigoQuestion": "0028"
       },
       {
         "code": "8.11",
         "name": "Rubio claro irisado",
         "family": "Cenizas Irisados",
-        "hex": "#705651"
+        "hex": "#705651",
+        "codigoOps": "7798120411044",
+        "codigoQuestion": "0027"
       },
       {
         "code": "9.11",
         "name": "Rubio muy claro irisado",
         "family": "Cenizas Irisados",
-        "hex": "#806560"
+        "hex": "#806560",
+        "codigoOps": "7798120411037",
+        "codigoQuestion": "0026"
       },
       {
         "code": "9.10",
         "name": "Pearl Ice",
         "family": "Tonos Fríos",
-        "hex": "#a79f9e"
+        "hex": "#a79f9e",
+        "codigoOps": "7798120412508",
+        "codigoQuestion": "0096"
       },
       {
         "code": "7.17",
         "name": "Lead Ice",
         "family": "Tonos Fríos",
-        "hex": "#694f4c"
+        "hex": "#694f4c",
+        "codigoOps": "7798120412515",
+        "codigoQuestion": "0097"
       },
       {
         "code": "10.21",
         "name": "Lilac Ice",
         "family": "Tonos Fríos",
-        "hex": "#b8afb3"
+        "hex": "#b8afb3",
+        "codigoOps": "7798120412492",
+        "codigoQuestion": "0095"
       },
       {
         "code": "10.51",
         "name": "Rosé Ice",
         "family": "Tonos Fríos",
-        "hex": "#bf938b"
+        "hex": "#bf938b",
+        "codigoOps": "7798120412485",
+        "codigoQuestion": "0094"
       },
       {
         "code": "5.53",
         "name": "Castaño claro chocolate",
         "family": "Chocolates",
-        "hex": "#40180b"
+        "hex": "#40180b",
+        "codigoOps": "7798120411266",
+        "codigoQuestion": "0049"
       },
       {
         "code": "6.53",
         "name": "Rubio oscuro chocolate",
         "family": "Chocolates",
-        "hex": "#4c2114"
+        "hex": "#4c2114",
+        "codigoOps": "7798120411259",
+        "codigoQuestion": "0048"
       },
       {
         "code": "7.53",
         "name": "Rubio chocolate",
         "family": "Chocolates",
-        "hex": "#713b23"
+        "hex": "#713b23",
+        "codigoOps": "7798120411709",
+        "codigoQuestion": "0093"
       },
       {
         "code": "6.23",
         "name": "Rubio oscuro marrón profundo",
         "family": "Marrones Fríos",
-        "hex": "#3d2619"
+        "hex": "#3d2619",
+        "codigoOps": "7798120411464",
+        "codigoQuestion": "0069"
       },
       {
         "code": "7.23",
         "name": "Rubio marrón profundo",
         "family": "Marrones Fríos",
-        "hex": "#512c24"
+        "hex": "#512c24",
+        "codigoOps": "7798120411457",
+        "codigoQuestion": "0068"
       },
       {
         "code": "5.35",
         "name": "Castaño claro dorado caoba",
         "family": "Marrones Cálidos",
-        "hex": "#532514"
+        "hex": "#532514",
+        "codigoOps": "7798120411495",
+        "codigoQuestion": "0072"
       },
       {
         "code": "6.35",
         "name": "Rubio oscuro dorado caoba",
         "family": "Marrones Cálidos",
-        "hex": "#612514"
+        "hex": "#612514",
+        "codigoOps": "7798120411488",
+        "codigoQuestion": "0071"
       },
       {
         "code": "7.35",
         "name": "Rubio dorado caoba",
         "family": "Marrones Cálidos",
-        "hex": "#7c391b"
+        "hex": "#7c391b",
+        "codigoOps": "7798120411471",
+        "codigoQuestion": "0070"
       },
       {
         "code": "7CM",
         "name": "Rubio caramel",
         "family": "Marrones Caramel",
-        "hex": "#99411d"
+        "hex": "#99411d",
+        "codigoOps": "7798120414441",
+        "codigoQuestion": "0112"
       },
       {
         "code": "8CM",
         "name": "Rubio claro caramel",
         "family": "Marrones Caramel",
-        "hex": "#b95427"
+        "hex": "#b95427",
+        "codigoOps": "7798120414458",
+        "codigoQuestion": "0113"
       },
       {
         "code": "6.52",
         "name": "Rubio oscuro tabaco",
         "family": "Tabacos",
-        "hex": "#4d2516"
+        "hex": "#4d2516",
+        "codigoOps": "7798120411099",
+        "codigoQuestion": "0032"
       },
       {
         "code": "7.52",
         "name": "Rubio tabaco",
         "family": "Tabacos",
-        "hex": "#8a4620"
+        "hex": "#8a4620",
+        "codigoOps": "7798120411082",
+        "codigoQuestion": "0031"
       },
       {
         "code": "8.52",
         "name": "Rubio claro tabaco",
         "family": "Tabacos",
-        "hex": "#a35532"
+        "hex": "#a35532",
+        "codigoOps": "7798120411075",
+        "codigoQuestion": "0030"
       },
       {
         "code": "5ME",
         "name": "Castaño claro marrón elemental",
         "family": "Marrones Elementales",
-        "hex": "#45201d"
+        "hex": "#45201d",
+        "codigoOps": "7798120411631",
+        "codigoQuestion": "0086"
       },
       {
         "code": "6ME",
         "name": "Rubio oscuro marrón elemental",
         "family": "Marrones Elementales",
-        "hex": "#5a2b24"
+        "hex": "#5a2b24",
+        "codigoOps": "7798120411624",
+        "codigoQuestion": "0085"
       },
       {
         "code": "7ME",
         "name": "Rubio marrón elemental",
         "family": "Marrones Elementales",
-        "hex": "#804331"
+        "hex": "#804331",
+        "codigoOps": "7798120411617",
+        "codigoQuestion": "0084"
       },
       {
         "code": "8ME",
         "name": "Rubio claro marrón elemental",
         "family": "Marrones Elementales",
-        "hex": "#894e37"
+        "hex": "#894e37",
+        "codigoOps": "7798120411693",
+        "codigoQuestion": "0092"
       },
       {
         "code": "5MK",
         "name": "Castaño claro moka mousse",
         "family": "Moka",
-        "hex": "#462b26"
+        "hex": "#462b26",
+        "codigoOps": "7798120414335",
+        "codigoQuestion": "0106"
       },
       {
         "code": "6MK",
         "name": "Rubio oscuro moka mousse",
         "family": "Moka",
-        "hex": "#513229"
+        "hex": "#513229",
+        "codigoOps": "7798120414342",
+        "codigoQuestion": "0107"
       },
       {
         "code": "7AV",
         "name": "Rubio avellana",
         "family": "Avellana",
-        "hex": "#905339"
+        "hex": "#905339",
+        "codigoOps": "7798120414359",
+        "codigoQuestion": "0108"
       },
       {
         "code": "8AV",
         "name": "Rubio claro avellana",
         "family": "Avellana",
-        "hex": "#a56a42"
+        "hex": "#a56a42",
+        "codigoOps": "7798120414366",
+        "codigoQuestion": "0109"
       },
       {
         "code": "5.3",
         "name": "Castaño claro dorado",
         "family": "Dorados",
-        "hex": "#49200d"
+        "hex": "#49200d",
+        "codigoOps": "7798120410986",
+        "codigoQuestion": "0021"
       },
       {
         "code": "6.3",
         "name": "Rubio oscuro dorado",
         "family": "Dorados",
-        "hex": "#5a2a1e"
+        "hex": "#5a2a1e",
+        "codigoOps": "7798120411358",
+        "codigoQuestion": "0058"
       },
       {
         "code": "7.3",
         "name": "Rubio dorado",
         "family": "Dorados",
-        "hex": "#a55531"
+        "hex": "#a55531",
+        "codigoOps": "7798120410979",
+        "codigoQuestion": "0020"
       },
       {
         "code": "8.3",
         "name": "Rubio claro dorado",
         "family": "Dorados",
-        "hex": "#b9713d"
+        "hex": "#b9713d",
+        "codigoOps": "7798120410962",
+        "codigoQuestion": "0019"
       },
       {
         "code": "9.3",
         "name": "Rubio muy claro dorado",
         "family": "Dorados",
-        "hex": "#c7a76f"
+        "hex": "#c7a76f",
+        "codigoOps": "7798120410955",
+        "codigoQuestion": "0018"
       },
       {
         "code": "6.31",
         "name": "Rubio oscuro dorado beige",
         "family": "Dorados Beige",
-        "hex": "#583020"
+        "hex": "#583020",
+        "codigoOps": "7798120411020",
+        "codigoQuestion": "0025"
       },
       {
         "code": "7.31",
         "name": "Rubio dorado beige",
         "family": "Dorados Beige",
-        "hex": "#804b2f"
+        "hex": "#804b2f",
+        "codigoOps": "7798120411013",
+        "codigoQuestion": "0024"
       },
       {
         "code": "8.31",
         "name": "Rubio claro dorado beige",
         "family": "Dorados Beige",
-        "hex": "#ac6f45"
+        "hex": "#ac6f45",
+        "codigoOps": "7798120411006",
+        "codigoQuestion": "0023"
       },
       {
         "code": "9.31",
         "name": "Rubio muy claro dorado ceniza",
         "family": "Dorados Beige",
-        "hex": "#bd8144"
+        "hex": "#bd8144",
+        "codigoOps": "7798120414144",
+        "codigoQuestion": "0103"
       },
       {
         "code": "10.31",
         "name": "Rubio extra claro dorado ceniza",
         "family": "Dorados Beige",
-        "hex": "#ccaf6f"
+        "hex": "#ccaf6f",
+        "codigoOps": "7798120414151",
+        "codigoQuestion": "0102"
       },
       {
         "code": "9.13",
         "name": "Rubio muy claro beige",
         "family": "Dorados Beige",
-        "hex": "#b28654"
+        "hex": "#b28654",
+        "codigoOps": "7798120410993",
+        "codigoQuestion": "0022"
       },
       {
         "code": "10.13",
         "name": "Rubio extra claro beige",
         "family": "Dorados Beige",
-        "hex": "#c4ae7c"
+        "hex": "#c4ae7c",
+        "codigoOps": "7798120411648",
+        "codigoQuestion": "0087"
       },
       {
         "code": "7.32",
         "name": "Rubio dorado miel",
         "family": "Dorados Miel",
-        "hex": "#824f32"
+        "hex": "#824f32",
+        "codigoOps": "7798120411365",
+        "codigoQuestion": "0059"
       },
       {
         "code": "8.32",
         "name": "Rubio claro dorado miel",
         "family": "Dorados Miel",
-        "hex": "#b2733e"
+        "hex": "#b2733e",
+        "codigoOps": "7798120411372",
+        "codigoQuestion": "0060"
       },
       {
         "code": "9.32",
         "name": "Rubio muy claro dorado miel",
         "family": "Dorados Miel",
-        "hex": "#b98544"
+        "hex": "#b98544",
+        "codigoOps": "7798120411389",
+        "codigoQuestion": "0061"
       },
       {
         "code": "10.32",
         "name": "Rubio extra claro dorado miel",
         "family": "Dorados Miel",
-        "hex": "#c19e6d"
+        "hex": "#c19e6d",
+        "codigoOps": "7798120411402",
+        "codigoQuestion": "0063"
       },
       {
         "code": "8.30",
         "name": "Rubio claro dorado intenso",
         "family": "Dorados Intensos",
-        "hex": "#d19435"
+        "hex": "#d19435",
+        "codigoOps": "7798120411280",
+        "codigoQuestion": "0051"
       },
       {
         "code": "9.33",
         "name": "Rubio muy claro dorado profundo",
         "family": "Dorados Intensos",
-        "hex": "#d1a654"
+        "hex": "#d1a654",
+        "codigoOps": "7798120411396",
+        "codigoQuestion": "0062"
       },
       {
         "code": "6.45",
         "name": "Rubio oscuro cobrizo caoba",
         "family": "Cobres",
-        "hex": "#562222"
+        "hex": "#562222",
+        "codigoOps": "7798120410924",
+        "codigoQuestion": "0015"
       },
       {
         "code": "7.46",
         "name": "Rubio cobrizo rojizo",
         "family": "Cobres",
-        "hex": "#99301f"
+        "hex": "#99301f",
+        "codigoOps": "7798120410917",
+        "codigoQuestion": "0014"
       },
       {
         "code": "7.40",
         "name": "Rubio cobrizo intenso",
         "family": "Cobres",
-        "hex": "#d8381b"
+        "hex": "#d8381b",
+        "codigoOps": "7798120411273",
+        "codigoQuestion": "0050"
       },
       {
         "code": "8.43",
         "name": "Rubio claro cobrizo dorado",
         "family": "Cobres",
-        "hex": "#d15330"
+        "hex": "#d15330",
+        "codigoOps": "7798120410900",
+        "codigoQuestion": "0013"
       },
       {
         "code": "8.34",
         "name": "Rubio claro dorado cobrizo",
         "family": "Cobres",
-        "hex": "#ae4c22"
+        "hex": "#ae4c22",
+        "codigoOps": "7798120410887",
+        "codigoQuestion": "0011"
       },
       {
         "code": "9.34",
         "name": "Rubio muy claro dorado cobrizo",
         "family": "Cobres",
-        "hex": "#b95529"
+        "hex": "#b95529",
+        "codigoOps": "7798120411655",
+        "codigoQuestion": "0088"
       },
       {
         "code": "7.46V",
         "name": "Rubio cobrizo rojizo vibrante",
         "family": "Cobrizos Vibrantes",
-        "hex": "#a21a0f"
+        "hex": "#a21a0f",
+        "codigoOps": "7798120414168",
+        "codigoQuestion": "0105"
       },
       {
         "code": "8.43V",
         "name": "Rubio claro cobrizo dorado vibrante",
         "family": "Cobrizos Vibrantes",
-        "hex": "#e3480e"
+        "hex": "#e3480e",
+        "codigoOps": "7798120414175",
+        "codigoQuestion": "0104"
       },
       {
         "code": "5.65",
         "name": "Castaño claro rojizo caoba",
         "family": "Rojos",
-        "hex": "#5f0c17"
+        "hex": "#5f0c17",
+        "codigoOps": "7798120411242",
+        "codigoQuestion": "0047"
       },
       {
         "code": "6.66",
         "name": "Rubio oscuro rojizo profundo",
         "family": "Rojos",
-        "hex": "#6a101a"
+        "hex": "#6a101a",
+        "codigoOps": "7798120410870",
+        "codigoQuestion": "0010"
       },
       {
         "code": "7.65",
         "name": "Rubio rojizo caoba",
         "family": "Rojos",
-        "hex": "#8f2839"
+        "hex": "#8f2839",
+        "codigoOps": "7798120411235",
+        "codigoQuestion": "0046"
       },
       {
         "code": "7.62",
         "name": "Rubio rojizo malva",
         "family": "Rojos",
-        "hex": "#86303d"
+        "hex": "#86303d",
+        "codigoOps": "7798120410863",
+        "codigoQuestion": "0009"
       },
       {
         "code": "6.64",
         "name": "Rubio oscuro rojizo cobrizo",
         "family": "Rojos Intensos",
-        "hex": "#8e0c12"
+        "hex": "#8e0c12",
+        "codigoOps": "7798120411327",
+        "codigoQuestion": "0055"
       },
       {
         "code": "7.64",
         "name": "Rubio rojizo cobrizo",
         "family": "Rojos Intensos",
-        "hex": "#a32020"
+        "hex": "#a32020",
+        "codigoOps": "7798120411310",
+        "codigoQuestion": "0054"
       },
       {
         "code": "5.6",
         "name": "Castaño claro caoba",
         "family": "Caobas",
-        "hex": "#4a1818"
+        "hex": "#4a1818",
+        "codigoOps": "7798120410948",
+        "codigoQuestion": "0017"
       },
       {
         "code": "6.6",
         "name": "Rubio oscuro caoba",
         "family": "Caobas",
-        "hex": "#5b1a1e"
+        "hex": "#5b1a1e",
+        "codigoOps": "7798120410931",
+        "codigoQuestion": "0016"
       },
       {
         "code": "5.20",
         "name": "Castaño claro violeta intenso",
         "family": "Violáceos",
-        "hex": "#330b1d"
+        "hex": "#330b1d",
+        "codigoOps": "7798120410894",
+        "codigoQuestion": "0012"
       },
       {
         "code": "5.62",
         "name": "Castaño claro rojizo violeta",
         "family": "Violáceos",
-        "hex": "#3f0d18"
+        "hex": "#3f0d18",
+        "codigoOps": "7798120411334",
+        "codigoQuestion": "0056"
       },
       {
         "code": "5.22",
         "name": "Castaño claro violeta profundo",
         "family": "Violáceos",
-        "hex": "#3f0a32"
+        "hex": "#3f0a32",
+        "codigoOps": "7798120411341",
+        "codigoQuestion": "0057"
       },
       {
         "code": "7.2",
         "name": "Rubio malva",
         "family": "Malvas",
-        "hex": "#623a3b"
+        "hex": "#623a3b",
+        "codigoOps": "7798120411303",
+        "codigoQuestion": "0053"
       },
       {
         "code": "8.2",
         "name": "Rubio claro malva",
         "family": "Malvas",
-        "hex": "#764b46"
+        "hex": "#764b46",
+        "codigoOps": "7798120411662",
+        "codigoQuestion": "0089"
       },
       {
         "code": "9.2",
         "name": "Rubio muy claro malva",
         "family": "Malvas",
-        "hex": "#8d655b"
+        "hex": "#8d655b",
+        "codigoOps": "7798120411297",
+        "codigoQuestion": "0052"
       },
       {
         "code": "10",
         "name": "Rubio extra claro",
         "family": "Aclarantes",
-        "hex": "#d2cdba"
+        "hex": "#d2cdba",
+        "codigoOps": "7798120411150",
+        "codigoQuestion": "0038"
       },
       {
         "code": "10.1",
         "name": "Rubio extra claro ceniza",
         "family": "Aclarantes",
-        "hex": "#c0b5aa"
+        "hex": "#c0b5aa",
+        "codigoOps": "7798120411167",
+        "codigoQuestion": "0039"
       },
       {
         "code": "10.2",
         "name": "Rubio extra claro malva",
         "family": "Aclarantes",
-        "hex": "#bcb0b6"
+        "hex": "#bcb0b6",
+        "codigoOps": "7798120411679",
+        "codigoQuestion": "0090"
       },
       {
         "code": "900",
         "name": "Súper aclarante neutro",
         "family": "Súper Aclarantes",
-        "hex": "#d2d0cc"
+        "hex": "#d2d0cc",
+        "codigoOps": "7798120411211",
+        "codigoQuestion": "0044"
       },
       {
         "code": "901",
         "name": "Súper aclarante ceniza",
         "family": "Súper Aclarantes",
-        "hex": "#dcd8d0"
+        "hex": "#dcd8d0",
+        "codigoOps": "7798120411228",
+        "codigoQuestion": "0045"
       },
       {
         "code": "912",
         "name": "Súper aclarante ceniza malva",
         "family": "Súper Aclarantes",
-        "hex": "#c7bdc3"
+        "hex": "#c7bdc3",
+        "codigoOps": "7798120411686",
+        "codigoQuestion": "0091"
       },
       {
         "code": "901S+",
         "name": "Max súper aclarante ceniza",
         "family": "Súper Aclarantes",
-        "hex": "#ada393"
+        "hex": "#ada393",
+        "codigoOps": "7798120414465",
+        "codigoQuestion": "0110"
       },
       {
         "code": "902S+",
         "name": "Max súper aclarante ceniza malva",
         "family": "Súper Aclarantes",
-        "hex": "#c1b0bc"
+        "hex": "#c1b0bc",
+        "codigoOps": "7798120414472",
+        "codigoQuestion": "0111"
       },
       {
         "code": "Azul",
         "name": "Azul",
         "family": "Mix Correctores",
-        "hex": "#21267b"
+        "hex": "#21267b",
+        "codigoOps": "7798120411198",
+        "codigoQuestion": "0042"
       },
       {
         "code": "Plata",
         "name": "Plata",
         "family": "Mix Correctores",
-        "hex": "#aba6b4"
+        "hex": "#aba6b4",
+        "codigoOps": "7798120411518",
+        "codigoQuestion": "0074"
       },
       {
         "code": "Verde Mate",
         "name": "Verde Mate",
         "family": "Mix Correctores",
-        "hex": "#524c19"
+        "hex": "#524c19",
+        "codigoOps": "7798120411501",
+        "codigoQuestion": "0073"
       },
       {
         "code": "Violeta",
         "name": "Violeta",
         "family": "Mix Correctores",
-        "hex": "#3f1b61"
+        "hex": "#3f1b61",
+        "codigoOps": "7798120411204",
+        "codigoQuestion": "0043"
       },
       {
         "code": "Rojo",
         "name": "Rojo",
         "family": "Mix Correctores",
-        "hex": "#c00100"
+        "hex": "#c00100",
+        "codigoOps": "7798120411181",
+        "codigoQuestion": "0041"
       },
       {
         "code": "Dorado",
         "name": "Dorado",
         "family": "Mix Correctores",
-        "hex": "#dd922b"
+        "hex": "#dd922b",
+        "codigoOps": "7798120411174",
+        "codigoQuestion": "0040"
       }
     ]
   },
@@ -668,212 +886,283 @@
         "code": "1",
         "name": "Negro",
         "family": "Naturales",
-        "hex": "#21201e"
+        "hex": "#21201e",
+        "codigoOps": "7798120413314",
+        "codigoQuestion": "0221"
       },
       {
         "code": "4",
         "name": "Castaño",
         "family": "Naturales",
-        "hex": "#32211c"
+        "hex": "#32211c",
+        "codigoOps": "7798120413321",
+        "codigoQuestion": "0222"
       },
       {
         "code": "5",
         "name": "Castaño claro",
         "family": "Naturales",
-        "hex": "#4c2312"
+        "hex": "#4c2312",
+        "codigoOps": "7798120413338",
+        "codigoQuestion": "0223"
       },
       {
         "code": "6",
         "name": "Rubio oscuro",
         "family": "Naturales",
-        "hex": "#6f4e36"
+        "hex": "#6f4e36",
+        "codigoOps": "7798120413345",
+        "codigoQuestion": "0224"
       },
       {
         "code": "7",
         "name": "Rubio",
         "family": "Naturales",
-        "hex": "#7e5437"
+        "hex": "#7e5437",
+        "codigoOps": "7798120413352",
+        "codigoQuestion": "0225"
       },
       {
         "code": "8",
         "name": "Rubio claro",
         "family": "Naturales",
-        "hex": "#c2b4ac"
+        "hex": "#c2b4ac",
+        "codigoOps": "7798120413369",
+        "codigoQuestion": "0226"
       },
       {
         "code": "9",
         "name": "Rubio muy claro",
         "family": "Naturales",
-        "hex": "#cabcb2"
+        "hex": "#cabcb2",
+        "codigoOps": "7798120413376",
+        "codigoQuestion": "0227"
       },
       {
         "code": "7.21",
         "name": "Rubio malva ceniza",
         "family": "Perlados",
-        "hex": "#5c3b3d"
+        "hex": "#5c3b3d",
+        "codigoOps": "7798120414519",
+        "codigoQuestion": "0267"
       },
       {
         "code": "8.21",
         "name": "Rubio claro malva ceniza",
         "family": "Perlados",
-        "hex": "#764c4b"
+        "hex": "#764c4b",
+        "codigoOps": "7798120413536",
+        "codigoQuestion": "0244"
       },
       {
         "code": "9.21",
         "name": "Rubio muy claro malva ceniza",
         "family": "Perlados",
-        "hex": "#946365"
+        "hex": "#946365",
+        "codigoOps": "7798120414526",
+        "codigoQuestion": "0266"
       },
       {
         "code": "10.21",
         "name": "Rubio extra claro malva ceniza",
         "family": "Perlados",
-        "hex": "#b9aeb2"
+        "hex": "#b9aeb2",
+        "codigoOps": "7798120414533",
+        "codigoQuestion": "0265"
       },
       {
         "code": "8.10",
         "name": "Rubio claro perla metalizado",
         "family": "Perlados",
-        "hex": "#787270"
+        "hex": "#787270",
+        "codigoOps": "7798120413543",
+        "codigoQuestion": "0243"
       },
       {
         "code": "10.10",
         "name": "Rubio extra claro perla",
         "family": "Perlados",
-        "hex": "#ad9b97"
+        "hex": "#ad9b97",
+        "codigoOps": "7798120413550",
+        "codigoQuestion": "0245"
       },
       {
         "code": "5.3",
         "name": "Castaño claro dorado",
         "family": "Dorados",
-        "hex": "#492317"
+        "hex": "#492317",
+        "codigoOps": "7798120413383",
+        "codigoQuestion": "0228"
       },
       {
         "code": "6.3",
         "name": "Rubio oscuro dorado",
         "family": "Dorados",
-        "hex": "#5b2e24"
+        "hex": "#5b2e24",
+        "codigoOps": "7798120413390",
+        "codigoQuestion": "0229"
       },
       {
         "code": "7.3",
         "name": "Rubio dorado",
         "family": "Dorados",
-        "hex": "#9f5433"
+        "hex": "#9f5433",
+        "codigoOps": "7798120413406",
+        "codigoQuestion": "0230"
       },
       {
         "code": "8.3",
         "name": "Rubio claro dorado",
         "family": "Dorados",
-        "hex": "#b46f3d"
+        "hex": "#b46f3d",
+        "codigoOps": "7798120413413",
+        "codigoQuestion": "0231"
       },
       {
         "code": "9.3",
         "name": "Rubio muy claro dorado",
         "family": "Dorados",
-        "hex": "#c3a16a"
+        "hex": "#c3a16a",
+        "codigoOps": "7798120413420",
+        "codigoQuestion": "0232"
       },
       {
         "code": "7.32",
         "name": "Rubio dorado miel",
         "family": "Dorados",
-        "hex": "#7e4f33"
+        "hex": "#7e4f33",
+        "codigoOps": "7798120414083",
+        "codigoQuestion": "0263"
       },
       {
         "code": "8.32",
         "name": "Rubio claro dorado miel",
         "family": "Dorados",
-        "hex": "#ae7343"
+        "hex": "#ae7343",
+        "codigoOps": "7798120414090",
+        "codigoQuestion": "0262"
       },
       {
         "code": "9.32",
         "name": "Rubio muy claro dorado miel",
         "family": "Dorados",
-        "hex": "#b37f46"
+        "hex": "#b37f46",
+        "codigoOps": "7798120414106",
+        "codigoQuestion": "0261"
       },
       {
         "code": "10.13",
         "name": "Rubio extra claro beige",
         "family": "Dorados",
-        "hex": "#c7af80"
+        "hex": "#c7af80",
+        "codigoOps": "7798120414120",
+        "codigoQuestion": "0260"
       },
       {
         "code": "9.31",
         "name": "Rubio muy claro dorado beige",
         "family": "Dorados",
-        "hex": "#bf894b"
+        "hex": "#bf894b",
+        "codigoOps": "7798120414557",
+        "codigoQuestion": "0268"
       },
       {
         "code": "10.31",
         "name": "Rubio extra claro dorado beige",
         "family": "Dorados",
-        "hex": "#d0b075"
+        "hex": "#d0b075",
+        "codigoOps": "7798120414540",
+        "codigoQuestion": "0269"
       },
       {
         "code": "5.1",
         "name": "Castaño claro ceniza",
         "family": "Cenizas",
-        "hex": "#39221a"
+        "hex": "#39221a",
+        "codigoOps": "7798120413437",
+        "codigoQuestion": "0239"
       },
       {
         "code": "6.1",
         "name": "Rubio oscuro ceniza",
         "family": "Cenizas",
-        "hex": "#452e28"
+        "hex": "#452e28",
+        "codigoOps": "7798120413444",
+        "codigoQuestion": "0240"
       },
       {
         "code": "7.1",
         "name": "Rubio ceniza",
         "family": "Cenizas",
-        "hex": "#644439"
+        "hex": "#644439",
+        "codigoOps": "7798120413451",
+        "codigoQuestion": "0241"
       },
       {
         "code": "8.1",
         "name": "Rubio claro ceniza",
         "family": "Cenizas",
-        "hex": "#6c4f42"
+        "hex": "#6c4f42",
+        "codigoOps": "7798120413468",
+        "codigoQuestion": "0242"
       },
       {
         "code": "7.46",
         "name": "Rubio cobrizo rojizo",
         "family": "Cobrizos",
-        "hex": "#a22119"
+        "hex": "#a22119",
+        "codigoOps": "7798120413512",
+        "codigoQuestion": "0233"
       },
       {
         "code": "8.43",
         "name": "Rubio claro cobrizo dorado",
         "family": "Cobrizos",
-        "hex": "#e0471a"
+        "hex": "#e0471a",
+        "codigoOps": "7798120414113",
+        "codigoQuestion": "0264"
       },
       {
         "code": "6.53",
         "name": "Rubio oscuro chocolate",
         "family": "Marrones",
-        "hex": "#54271c"
+        "hex": "#54271c",
+        "codigoOps": "7798120413475",
+        "codigoQuestion": "0234"
       },
       {
         "code": "7.8",
         "name": "Rubio marrón neutro",
         "family": "Marrones",
-        "hex": "#804433"
+        "hex": "#804433",
+        "codigoOps": "7798120413482",
+        "codigoQuestion": "0235"
       },
       {
         "code": "8.53",
         "name": "Rubio claro chocolate",
         "family": "Marrones",
-        "hex": "#8a5638"
+        "hex": "#8a5638",
+        "codigoOps": "7798120413499",
+        "codigoQuestion": "0236"
       },
       {
         "code": "10.53",
         "name": "Rubio extra claro chocolate",
         "family": "Marrones",
-        "hex": "#ad8f6f"
+        "hex": "#ad8f6f",
+        "codigoOps": "7798120413505",
+        "codigoQuestion": "0237"
       },
       {
         "code": "5.65",
         "name": "Castaño claro rojizo caoba",
         "family": "Rojizos",
-        "hex": "#51211b"
+        "hex": "#51211b",
+        "codigoOps": "7798120413529",
+        "codigoQuestion": "0238"
       }
     ]
-  }
+  },
+  "codigos": "codigoOps = código interno del tono en Operaciones (código de barras). codigoQuestion = código del formulario de pedido Question v45 (0001-0109 Coloration, 0221+ Lumiplex). Fuente: topstyle-operaciones, migraciones 020 y 028 (2026-12-10)."
 }
