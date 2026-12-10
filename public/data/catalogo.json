@@ -1,6 +1,6 @@
 {
   "note": "Catálogo de la app pública. SIN precios (decisión de negocio, PRD §3.2). Solo productos activos. linea: coloracion|intelligent|styling|salon|beautycolor. Una presentación por producto (spec Operaciones 2026-11-03). codigoOps/nombreOps/presentacion = catálogo de Operaciones; null = falta cargar.",
-  "count": 105,
+  "count": 116,
   "productos": [
     {
       "id": "coloration-full-plex-60g",
@@ -41,7 +41,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 cc",
-      "codigoOps": null,
+      "codigoOps": "322",
       "nombreOps": null
     },
     {
@@ -55,7 +55,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 cc",
-      "codigoOps": null,
+      "codigoOps": "323",
       "nombreOps": null
     },
     {
@@ -69,7 +69,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 cc",
-      "codigoOps": null,
+      "codigoOps": "324",
       "nombreOps": null
     },
     {
@@ -83,7 +83,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 cc",
-      "codigoOps": null,
+      "codigoOps": "325",
       "nombreOps": null
     },
     {
@@ -97,7 +97,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 ml",
-      "codigoOps": null,
+      "codigoOps": "382",
       "nombreOps": null
     },
     {
@@ -111,7 +111,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 ml",
-      "codigoOps": null,
+      "codigoOps": "246",
       "nombreOps": null
     },
     {
@@ -125,7 +125,21 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 ml",
-      "codigoOps": null,
+      "codigoOps": "247",
+      "nombreOps": null
+    },
+    {
+      "id": "lumiplex-activador-19vol-900",
+      "nombre": "Emulsión Activadora Lumiplex 19 Vol. 900 ml",
+      "marca": "Question Professional",
+      "linea": "coloracion",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/lumiplex-activador-19vol-900.png",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "900 ml",
+      "codigoOps": "270",
       "nombreOps": null
     },
     {
@@ -139,7 +153,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "500 g",
-      "codigoOps": null,
+      "codigoOps": "367",
       "nombreOps": null
     },
     {
@@ -153,7 +167,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "500 g",
-      "codigoOps": null,
+      "codigoOps": "249",
       "nombreOps": null
     },
     {
@@ -167,7 +181,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "500 g",
-      "codigoOps": null,
+      "codigoOps": "250",
       "nombreOps": null
     },
     {
@@ -181,7 +195,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "300 ml",
-      "codigoOps": null,
+      "codigoOps": "366",
       "nombreOps": null
     },
     {
@@ -195,7 +209,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "210 ml",
-      "codigoOps": null,
+      "codigoOps": "383",
       "nombreOps": "Twelve"
     },
     {
@@ -209,7 +223,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1000 cc",
-      "codigoOps": null,
+      "codigoOps": "356",
       "nombreOps": null
     },
     {
@@ -223,7 +237,35 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "250 cc",
-      "codigoOps": null,
+      "codigoOps": "357",
+      "nombreOps": null
+    },
+    {
+      "id": "mascara-capilar-post-color-1000",
+      "nombre": "Máscara Post Color 1000 ml",
+      "marca": "Question Professional",
+      "linea": "salon",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/mascara-capilar-post-color-1000.png",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "1000 ml",
+      "codigoOps": "358",
+      "nombreOps": null
+    },
+    {
+      "id": "mascara-capilar-post-color-250",
+      "nombre": "Máscara Post Color 250 ml",
+      "marca": "Question Professional",
+      "linea": "salon",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/mascara-capilar-post-color-250.png",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "250 ml",
+      "codigoOps": "359",
       "nombreOps": null
     },
     {
@@ -237,7 +279,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "480 ml",
-      "codigoOps": null,
+      "codigoOps": "820",
       "nombreOps": null
     },
     {
@@ -251,7 +293,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "480 ml",
-      "codigoOps": null,
+      "codigoOps": "821",
       "nombreOps": null
     },
     {
@@ -265,7 +307,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "500 ml",
-      "codigoOps": null,
+      "codigoOps": "822",
       "nombreOps": null
     },
     {
@@ -279,7 +321,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 ml",
-      "codigoOps": null,
+      "codigoOps": "314",
       "nombreOps": null
     },
     {
@@ -293,7 +335,21 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "900 ml",
-      "codigoOps": null,
+      "codigoOps": "315",
+      "nombreOps": null
+    },
+    {
+      "id": "crema-enjuague-900",
+      "nombre": "Crema Enjuague 900 ml",
+      "marca": "Question Professional",
+      "linea": "salon",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/crema-enjuague-900.jpg",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "900 ml",
+      "codigoOps": "316",
       "nombreOps": null
     },
     {
@@ -307,7 +363,21 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "200 ml",
-      "codigoOps": null,
+      "codigoOps": "906",
+      "nombreOps": null
+    },
+    {
+      "id": "silver-shampoo-960",
+      "nombre": "Silver Shampoo 960 ml",
+      "marca": "Question Professional",
+      "linea": "salon",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/silver-shampoo-960.jpg",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "960 ml",
+      "codigoOps": "908",
       "nombreOps": null
     },
     {
@@ -321,7 +391,21 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "160 ml",
-      "codigoOps": null,
+      "codigoOps": "907",
+      "nombreOps": null
+    },
+    {
+      "id": "silver-acondicionador-960ml",
+      "nombre": "Silver Acondicionador 960 ml",
+      "marca": "Question Professional",
+      "linea": "salon",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/silver-acondicionador-960ml.jpg",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "960 ml",
+      "codigoOps": "909",
       "nombreOps": null
     },
     {
@@ -335,21 +419,35 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "500 ml",
-      "codigoOps": null,
+      "codigoOps": "917",
       "nombreOps": null
     },
     {
-      "id": "qstyle-finish-spray",
-      "nombre": "Q Style Finish Spray 488 ml (Medium / Strong)",
+      "id": "qstyle-finish-spray-normal",
+      "nombre": "Q Style Finish Spray Normal 488 ml",
       "marca": "Question Professional",
       "linea": "styling",
       "sublinea": null,
       "codigo": null,
-      "imagen": "assets/productos/qstyle-finish-spray.png",
+      "imagen": "assets/productos/qstyle-finish-spray-normal.png",
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "488 ml",
-      "codigoOps": null,
+      "codigoOps": "872",
+      "nombreOps": null
+    },
+    {
+      "id": "qstyle-finish-spray-fuerte",
+      "nombre": "Q Style Finish Spray Fuerte 488 ml",
+      "marca": "Question Professional",
+      "linea": "styling",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/qstyle-finish-spray-fuerte.png",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "488 ml",
+      "codigoOps": "873",
       "nombreOps": null
     },
     {
@@ -363,7 +461,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "250 ml",
-      "codigoOps": null,
+      "codigoOps": "875",
       "nombreOps": null
     },
     {
@@ -377,7 +475,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "225 ml",
-      "codigoOps": null,
+      "codigoOps": "874",
       "nombreOps": null
     },
     {
@@ -391,7 +489,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "235 ml",
-      "codigoOps": null,
+      "codigoOps": "869",
       "nombreOps": null
     },
     {
@@ -401,11 +499,39 @@
       "linea": "styling",
       "sublinea": null,
       "codigo": null,
-      "imagen": "assets/productos/qstyle-volume-fix.png",
+      "imagen": "assets/productos/qstyle-volume-fix.jpg",
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "190 ml",
-      "codigoOps": null,
+      "codigoOps": "878",
+      "nombreOps": null
+    },
+    {
+      "id": "qstyle-coolfix-gel",
+      "nombre": "Q Style Coolfix Gel 230 ml",
+      "marca": "Question Professional",
+      "linea": "styling",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/qstyle-coolfix-gel.jpg",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "230 ml",
+      "codigoOps": "876",
+      "nombreOps": null
+    },
+    {
+      "id": "qstyle-oil-molecular-flex",
+      "nombre": "Q Style Oil Molecular Flex 75 ml",
+      "marca": "Question Professional",
+      "linea": "styling",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/qstyle-oil-molecular-flex.jpg",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "75 ml",
+      "codigoOps": "877",
       "nombreOps": null
     },
     {
@@ -419,7 +545,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "160 ml",
-      "codigoOps": null,
+      "codigoOps": "870",
       "nombreOps": null
     },
     {
@@ -433,7 +559,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "240 ml",
-      "codigoOps": null,
+      "codigoOps": "871",
       "nombreOps": "Termic Protect"
     },
     {
@@ -447,11 +573,39 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "100 ml",
-      "codigoOps": null,
+      "codigoOps": "823",
       "nombreOps": null
     },
     {
-      "id": "is-nutriv-cell-shampoo-330",
+      "id": "hair-mist-garden-100",
+      "nombre": "Garden — Hair Mist & Eau de Parfum 100 ml",
+      "marca": "Question Professional",
+      "linea": "styling",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/hair-mist-garden-100.jpg",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "100 ml",
+      "codigoOps": "824",
+      "nombreOps": null
+    },
+    {
+      "id": "hair-mist-mare-100",
+      "nombre": "Mare — Hair Mist & Eau de Parfum 100 ml",
+      "marca": "Question Professional",
+      "linea": "styling",
+      "sublinea": null,
+      "codigo": null,
+      "imagen": "assets/productos/hair-mist-mare-100.jpg",
+      "requiereVariante": false,
+      "lineaVariante": null,
+      "presentacion": "100 ml",
+      "codigoOps": "825",
+      "nombreOps": null
+    },
+    {
+      "id": "is-nutriv-cell-shampoo",
       "nombre": "Nutriv Cell Shampoo 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -461,7 +615,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "826",
       "nombreOps": null
     },
     {
@@ -475,12 +629,12 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "829",
       "nombreOps": null
     },
     {
-      "id": "is-nutriv-cell-acond-250",
-      "nombre": "Nutriv Cell Acondicionador 250 ml",
+      "id": "is-nutriv-cell-acond",
+      "nombre": "Nutriv Cell Acondicionador 230 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
       "sublinea": null,
@@ -488,8 +642,8 @@
       "imagen": "assets/productos/is-nutriv-cell-acond.jpg",
       "requiereVariante": false,
       "lineaVariante": null,
-      "presentacion": "250 ml",
-      "codigoOps": null,
+      "presentacion": "230 ml",
+      "codigoOps": "879",
       "nombreOps": null
     },
     {
@@ -503,11 +657,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "831",
       "nombreOps": null
     },
     {
-      "id": "is-nutriv-cell-mascara-330",
+      "id": "is-nutriv-cell-mascara",
       "nombre": "Nutriv Cell Máscara 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -517,7 +671,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "827",
       "nombreOps": null
     },
     {
@@ -531,11 +685,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "850 ml",
-      "codigoOps": null,
+      "codigoOps": "830",
       "nombreOps": null
     },
     {
-      "id": "is-color-defense-shampoo-330",
+      "id": "is-color-defense-shampoo",
       "nombre": "Color Defense Shampoo 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -563,7 +717,7 @@
       "nombreOps": "Shampoo Color Defense"
     },
     {
-      "id": "is-color-defense-acond-230",
+      "id": "is-color-defense-acond",
       "nombre": "Color Defense Acondicionador 230 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -591,7 +745,7 @@
       "nombreOps": "Acondicionador Color Defense"
     },
     {
-      "id": "is-color-defense-mascara-330",
+      "id": "is-color-defense-mascara",
       "nombre": "Color Defense Máscara Protectora 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -601,7 +755,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "839",
       "nombreOps": "Mascara Color Defense"
     },
     {
@@ -615,11 +769,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "850 ml",
-      "codigoOps": null,
+      "codigoOps": "842",
       "nombreOps": null
     },
     {
-      "id": "is-keratin-lift-shampoo-330",
+      "id": "is-keratin-lift-shampoo",
       "nombre": "Keratin Lift Shampoo 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -629,7 +783,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "852",
       "nombreOps": null
     },
     {
@@ -643,7 +797,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "854",
       "nombreOps": null
     },
     {
@@ -657,11 +811,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "200 ml",
-      "codigoOps": null,
+      "codigoOps": "809",
       "nombreOps": null
     },
     {
-      "id": "is-keratin-lift-mascara-330",
+      "id": "is-keratin-lift-mascara",
       "nombre": "Keratin Lift Máscara 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -671,7 +825,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "853",
       "nombreOps": null
     },
     {
@@ -685,7 +839,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "850 ml",
-      "codigoOps": null,
+      "codigoOps": "855",
       "nombreOps": null
     },
     {
@@ -699,7 +853,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "10 ml",
-      "codigoOps": null,
+      "codigoOps": "808",
       "nombreOps": null
     },
     {
@@ -713,11 +867,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "75 ml",
-      "codigoOps": null,
+      "codigoOps": "819",
       "nombreOps": null
     },
     {
-      "id": "is-volumizer-shampoo-330",
+      "id": "is-volumizer-shampoo",
       "nombre": "Volumizer Shampoo 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -727,7 +881,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "832",
       "nombreOps": null
     },
     {
@@ -741,12 +895,12 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "835",
       "nombreOps": null
     },
     {
-      "id": "is-volumizer-acond-250",
-      "nombre": "Volumizer Acondicionador 250 ml",
+      "id": "is-volumizer-acond",
+      "nombre": "Volumizer Acondicionador 230 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
       "sublinea": null,
@@ -754,8 +908,8 @@
       "imagen": "assets/productos/is-volumizer-acond.jpg",
       "requiereVariante": false,
       "lineaVariante": null,
-      "presentacion": "250 ml",
-      "codigoOps": null,
+      "presentacion": "230 ml",
+      "codigoOps": "834",
       "nombreOps": null
     },
     {
@@ -769,11 +923,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "837",
       "nombreOps": null
     },
     {
-      "id": "is-volumizer-mascara-330",
+      "id": "is-volumizer-mascara",
       "nombre": "Volumizer Máscara Revitalizante 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -783,7 +937,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "833",
       "nombreOps": null
     },
     {
@@ -797,11 +951,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "850 ml",
-      "codigoOps": null,
+      "codigoOps": "836",
       "nombreOps": null
     },
     {
-      "id": "is-lumiere-shampoo-330",
+      "id": "is-lumiere-shampoo",
       "nombre": "Lumière Shampoo 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -811,7 +965,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "847",
       "nombreOps": null
     },
     {
@@ -825,7 +979,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "849",
       "nombreOps": null
     },
     {
@@ -839,11 +993,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "200 ml",
-      "codigoOps": null,
+      "codigoOps": "910",
       "nombreOps": null
     },
     {
-      "id": "is-lumiere-mascara-330",
+      "id": "is-lumiere-mascara",
       "nombre": "Lumière Máscara Tratante 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -853,7 +1007,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "848",
       "nombreOps": null
     },
     {
@@ -867,7 +1021,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "850 ml",
-      "codigoOps": null,
+      "codigoOps": "850",
       "nombreOps": null
     },
     {
@@ -881,7 +1035,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "10 ml",
-      "codigoOps": null,
+      "codigoOps": "911",
       "nombreOps": null
     },
     {
@@ -895,11 +1049,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "75 ml",
-      "codigoOps": null,
+      "codigoOps": "378",
       "nombreOps": null
     },
     {
-      "id": "is-intensive-shampoo-330",
+      "id": "is-intensive-shampoo",
       "nombre": "Intensive Repair Shampoo Reparador 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -909,7 +1063,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "863",
       "nombreOps": null
     },
     {
@@ -923,11 +1077,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "866",
       "nombreOps": null
     },
     {
-      "id": "is-intensive-balsamo-240",
+      "id": "is-intensive-balsamo",
       "nombre": "Intensive Repair Bálsamo Reparador 240 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -937,7 +1091,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "240 ml",
-      "codigoOps": null,
+      "codigoOps": "865",
       "nombreOps": null
     },
     {
@@ -951,11 +1105,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "868",
       "nombreOps": null
     },
     {
-      "id": "is-intensive-mascara-330",
+      "id": "is-intensive-mascara",
       "nombre": "Intensive Repair Máscara Reparadora 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -965,7 +1119,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "864",
       "nombreOps": null
     },
     {
@@ -979,11 +1133,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "850 ml",
-      "codigoOps": null,
+      "codigoOps": "867",
       "nombreOps": null
     },
     {
-      "id": "is-hair-resist-shampoo-330",
+      "id": "is-hair-resist-shampoo",
       "nombre": "Hair Resist Shampoo 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -993,7 +1147,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "844",
       "nombreOps": null
     },
     {
@@ -1007,11 +1161,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "845",
       "nombreOps": null
     },
     {
-      "id": "is-equilibre-shampoo-330",
+      "id": "is-equilibre-shampoo",
       "nombre": "Équilibre Shampoo 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -1021,7 +1175,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "857",
       "nombreOps": null
     },
     {
@@ -1035,12 +1189,12 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "860",
       "nombreOps": null
     },
     {
-      "id": "is-equilibre-acond-250",
-      "nombre": "Équilibre Acondicionador 250 ml",
+      "id": "is-equilibre-acond",
+      "nombre": "Équilibre Acondicionador 230 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
       "sublinea": null,
@@ -1048,8 +1202,8 @@
       "imagen": "assets/productos/is-equilibre-acond.png",
       "requiereVariante": false,
       "lineaVariante": null,
-      "presentacion": "250 ml",
-      "codigoOps": null,
+      "presentacion": "230 ml",
+      "codigoOps": "859",
       "nombreOps": null
     },
     {
@@ -1063,11 +1217,11 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "1500 ml",
-      "codigoOps": null,
+      "codigoOps": "862",
       "nombreOps": null
     },
     {
-      "id": "is-equilibre-mascara-330",
+      "id": "is-equilibre-mascara",
       "nombre": "Équilibre Máscara Capilar 330 ml",
       "marca": "Question Professional",
       "linea": "intelligent",
@@ -1077,7 +1231,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "330 ml",
-      "codigoOps": null,
+      "codigoOps": "858",
       "nombreOps": null
     },
     {
@@ -1091,7 +1245,7 @@
       "requiereVariante": false,
       "lineaVariante": null,
       "presentacion": "850 ml",
-      "codigoOps": null,
+      "codigoOps": "861",
       "nombreOps": null
     },
     {
@@ -1474,85 +1628,31 @@
     }
   ],
   "legado": {
-    "is-nutriv-cell-shampoo": [
-      "is-nutriv-cell-shampoo-330",
-      "is-nutriv-cell-shampoo-1500"
-    ],
-    "is-nutriv-cell-acond": [
-      "is-nutriv-cell-acond-250",
-      "is-nutriv-cell-acond-1500"
-    ],
-    "is-nutriv-cell-mascara": [
-      "is-nutriv-cell-mascara-330",
-      "is-nutriv-cell-mascara-850"
-    ],
-    "is-color-defense-shampoo": [
-      "is-color-defense-shampoo-330",
-      "is-color-defense-shampoo-1500"
-    ],
-    "is-color-defense-acond": [
-      "is-color-defense-acond-230",
-      "is-color-defense-acond-1500"
-    ],
-    "is-color-defense-mascara": [
-      "is-color-defense-mascara-330",
-      "is-color-defense-mascara-850"
-    ],
-    "is-keratin-lift-shampoo": [
-      "is-keratin-lift-shampoo-330",
-      "is-keratin-lift-shampoo-1500"
-    ],
-    "is-keratin-lift-mascara": [
-      "is-keratin-lift-mascara-330",
-      "is-keratin-lift-mascara-850"
-    ],
-    "is-volumizer-shampoo": [
-      "is-volumizer-shampoo-330",
-      "is-volumizer-shampoo-1500"
-    ],
-    "is-volumizer-acond": [
-      "is-volumizer-acond-250",
-      "is-volumizer-acond-1500"
-    ],
-    "is-volumizer-mascara": [
-      "is-volumizer-mascara-330",
-      "is-volumizer-mascara-850"
-    ],
-    "is-lumiere-shampoo": [
-      "is-lumiere-shampoo-330",
-      "is-lumiere-shampoo-1500"
-    ],
-    "is-lumiere-mascara": [
-      "is-lumiere-mascara-330",
-      "is-lumiere-mascara-850"
-    ],
-    "is-intensive-shampoo": [
-      "is-intensive-shampoo-330",
-      "is-intensive-shampoo-1500"
-    ],
-    "is-intensive-balsamo": [
-      "is-intensive-balsamo-240",
-      "is-intensive-balsamo-1500"
-    ],
-    "is-intensive-mascara": [
-      "is-intensive-mascara-330",
-      "is-intensive-mascara-850"
-    ],
-    "is-hair-resist-shampoo": [
-      "is-hair-resist-shampoo-330",
-      "is-hair-resist-shampoo-1500"
-    ],
-    "is-equilibre-shampoo": [
-      "is-equilibre-shampoo-330",
-      "is-equilibre-shampoo-1500"
-    ],
-    "is-equilibre-acond": [
-      "is-equilibre-acond-250",
-      "is-equilibre-acond-1500"
-    ],
-    "is-equilibre-mascara": [
-      "is-equilibre-mascara-330",
-      "is-equilibre-mascara-850"
+    "qstyle-finish-spray": [
+      "qstyle-finish-spray-normal",
+      "qstyle-finish-spray-fuerte"
     ]
+  },
+  "renombres": {
+    "is-nutriv-cell-shampoo-330": "is-nutriv-cell-shampoo",
+    "is-nutriv-cell-acond-250": "is-nutriv-cell-acond",
+    "is-nutriv-cell-mascara-330": "is-nutriv-cell-mascara",
+    "is-color-defense-shampoo-330": "is-color-defense-shampoo",
+    "is-color-defense-acond-230": "is-color-defense-acond",
+    "is-color-defense-mascara-330": "is-color-defense-mascara",
+    "is-keratin-lift-shampoo-330": "is-keratin-lift-shampoo",
+    "is-keratin-lift-mascara-330": "is-keratin-lift-mascara",
+    "is-volumizer-shampoo-330": "is-volumizer-shampoo",
+    "is-volumizer-acond-250": "is-volumizer-acond",
+    "is-volumizer-mascara-330": "is-volumizer-mascara",
+    "is-lumiere-shampoo-330": "is-lumiere-shampoo",
+    "is-lumiere-mascara-330": "is-lumiere-mascara",
+    "is-intensive-shampoo-330": "is-intensive-shampoo",
+    "is-intensive-balsamo-240": "is-intensive-balsamo",
+    "is-intensive-mascara-330": "is-intensive-mascara",
+    "is-hair-resist-shampoo-330": "is-hair-resist-shampoo",
+    "is-equilibre-shampoo-330": "is-equilibre-shampoo",
+    "is-equilibre-acond-250": "is-equilibre-acond",
+    "is-equilibre-mascara-330": "is-equilibre-mascara"
   }
 }

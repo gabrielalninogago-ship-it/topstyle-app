@@ -77,6 +77,7 @@ document.addEventListener('alpine:init', () => {
         const data = await resp.json();
         this.productos = data.productos || [];
         this.legado = data.legado || {};
+        this.renombres = data.renombres || {};
         this._migrarLegado();
       } catch (e) {
         console.error('No se pudo cargar el catálogo:', e);
@@ -97,32 +98,43 @@ document.addEventListener('alpine:init', () => {
     // presentación es un producto aparte. Los items guardados con el id viejo no
     // dicen qué tamaño era, así que no los adivinamos: los sacamos y avisamos.
     legado: {},
+    // Ids que cambiaron de nombre sin cambiar de producto (catálogo dic-2026:
+    // la app pasa a usar los mismos ids que la web). Se reescriben en silencio.
+    renombres: {},
     _limpiarItems(items) {
       const fuera = [];
+      let renombrado = false;
+      (items || []).forEach(i => {
+        if (this.renombres[i.id]) { i.id = this.renombres[i.id]; renombrado = true; }
+      });
       const quedan = (items || []).filter(i => {
         if (this.legado[i.id]) { fuera.push(i.id); return false; }
         return true;
       });
-      return { quedan, fuera };
+      return { quedan, fuera, renombrado };
     },
     _migrarLegado() {
-      if (!Object.keys(this.legado).length) return;
+      if (!Object.keys(this.legado).length && !Object.keys(this.renombres).length) return;
       let hubo = false;
       const c = this._limpiarItems(this.carrito);
       if (c.fuera.length) { this.carrito = c.quedan; this._persistirCarrito(); hubo = true; }
+      else if (c.renombrado) this._persistirCarrito();
       const ultimos = this._leerLS(LS.ultimos, []);
       let tocado = false;
       ultimos.forEach(p => {
         const r = this._limpiarItems(p.items);
-        if (r.fuera.length) { p.items = r.quedan; tocado = true; }
+        if (r.fuera.length) { p.items = r.quedan; tocado = true; hubo = true; }
+        else if (r.renombrado) tocado = true;
       });
-      if (tocado) { this._guardarLS(LS.ultimos, ultimos); this.ultimoPedido = ultimos[0] || null; hubo = true; }
+      if (tocado) { this._guardarLS(LS.ultimos, ultimos); this.ultimoPedido = ultimos[0] || null; }
       if (this.pedidoFrecuente) {
         const r = this._limpiarItems(this.pedidoFrecuente.items);
         if (r.fuera.length) {
           this.pedidoFrecuente.items = r.quedan;
           this._guardarLS(LS.frecuente, this.pedidoFrecuente);
           hubo = true;
+        } else if (r.renombrado) {
+          this._guardarLS(LS.frecuente, this.pedidoFrecuente);
         }
       }
       if (hubo) this.mostrarToast('Algunos productos ahora vienen por tamaño: volvé a elegirlos en el catálogo');

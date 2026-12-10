@@ -5,6 +5,24 @@ Rutina de cierre de sesión: grabar memorias, anotar acá el resumen, commit + p
 
 ---
 
+## Sesión 9 — 2026-12-10 (catálogo diciembre: mismos ids que la web)
+
+Sincronización con el catálogo de diciembre (`cambios_2026-12.csv`). La app queda
+con los mismos 89 productos Question que la web y Meta, con el mismo id y su
+`codigoOps` (faltan solo `fullplex` y `lumicolor`, que no son códigos numéricos).
+Beauty Color (27) sigue igual.
+- 20 ids de Intelligent pierden el sufijo (`is-nutriv-cell-shampoo-330` pasa a
+  `is-nutriv-cell-shampoo`, como en la web). Nuevo bloque `renombres` en el
+  catálogo: `app.js` reescribe esos ids en carrito, últimos pedidos y frecuente.
+- `qstyle-finish-spray` se separa en `-normal` y `-fuerte` (va a `legado`).
+- Altas: crema-enjuague-900, lumiplex-activador-19vol-900, máscara post color
+  1000/250, coolfix, oil molecular, silver-shampoo-960,
+  silver-acondicionador-960ml (909), hair-mist-garden-100 y hair-mist-mare-100.
+- Acondicionadores Nutriv Cell, Volumizer y Équilibre: 250 ml pasa a 230 ml.
+- Foto nueva de Volume Fix (frasco blanco). SW `v21` -> `v22`.
+
+---
+
 ## Sesión 8 — 2026-12-01 (White Power Plex salía como "Polvo decolorante")
 
 Bug introducido en la sesión 6: a `white-power-plex-500` se le cargó
